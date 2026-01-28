@@ -1,0 +1,144 @@
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <title>SDIHS School Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER */
+        header {
+            background-color: skyblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            height: 30%;
+        }
+
+        nav.topnav {
+            background-color: blue ;
+            overflow: hidden;
+        }
+
+        nav.topnav a {
+            float: left;
+            padding: 14px 20px;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav.topnav a:hover {
+            background-color: blue
+        }
+
+       
+        nav.sidebar {
+            width: 220px;
+            background: skyblue;
+            padding: 20px;
+            box-shadow: 2px 0 5px.           rgba(0,0,0,0.1);
+            }
+
+        .sidebar ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 10px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .sidebar li:hover {
+            background-color: #f4c2c2;
+        }
+
+        /* ARTICLE */
+        article {
+            padding: 30px;
+            width: 70%;
+            background-color: none;
+            height: 150px;
+        } 
+
+
+        /* FOOTER */
+        footer {
+            background-color:blue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: px;
+        }
+    </style>
+</head>
+
+<body> 
+  
+    <header>
+      <h1>SDIHS</h1>
+      <p>Barangay Santo Domingo,Santa Rosa City, Laguna<p>
+</header>
+
+
+   
+
+    <!-- TOP MENU -->
+    <nav class="topnav">
+        <a href="Copy.html">Home</a>
+        <a href="page1.html">First Quarter</a>
+        <a href="jes.html">Second Quarter</a> 
+<a 
+href="https://www.facebook.com/share/jespee.ebaldone/">About</a>
+    </nav>
+
+<div class="container">
+        <!-- SIDEBAR -->
+        <nav class="sidebar">
+            <ul>
+                <li onclick="showProfile(Crazykent.html)">School Profile</li>
+                <li onclick="showSHS()">SHS</li>
+                <li onclick="showJHS()">JHS</li>
+            </ul>
+        </nav>
+
+        <!-- ARTICLE -->
+        <article id="content">
+            <h1>School Profile</h1>
+            <p>Santo Domingo Integrated High School founded in 1971.</p>
+            <p>It is located at Barangay Santo Domingo, City of Santa Rosa, Laguna.</p>
+        </article>
+    </div>
+
+    <footer>
+        <p> jespee.ebaldone@gmail.com | 09934995434 </p>
+       
+    </footer>
+
+    <!-- JAVASCRIPT  -->
+    <script>
+        function showProfile() {
+            document.getElementById("content").innerHTML = `
+                <h1>School Profile</h1>
+                <p>Santo Domingo Integrated High School founded in 1971.</p>
+                <p>It is located at Barangay Santo Domingo, City of Santa Rosa, Laguna.</p>
+            `;
+        }
+
+        function showSHS() {
+            document.getElementById("content").innerHTML = `
+                <h1>Senior High School (SHS)</h1>
+                <p>SDIHS offers SHS strands such as HUMSS, GAS, STEM, and ABM.</p>
+                <p>SHS prepares students for college, employment, or entrepreneurship.</p>
+            `;
+        }
+
+</html>
